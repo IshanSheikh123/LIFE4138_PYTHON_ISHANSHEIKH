@@ -1,5 +1,5 @@
 # LIFE4138 PYTHON SECTION OF COURSEWORK BY ISHAN SHEIKH
- scripts.py = pumpkins challenge script
+ script.py = pumpkins challenge script
  
  requirements.txt = python packages needed
  
@@ -11,4 +11,4 @@
  
  InsectGrowthTranslation.py = Translated version of the R insect growth into python
 
-The remaining files are created by running the scripts I listed above.
+The remaining files are created by running the scripts I listed above or input data needed for scripts to run.
